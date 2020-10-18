@@ -265,5 +265,42 @@ the follow-up time needs to be extended based on onset of the symptoms of the mo
 78.	**Specific Attribute of "Dropped":**
 The signal/event/cluster is not COVID-19 related, therefore the file is closed.
 
+ENTITY: SAMPLE
+
+79.	Lab Sample ID:
+A unique laboratory identification number for a sample of a given case. The lab sample ID is linked to the EPID Number of the associated case.
+80.	EPID Number:
+A unique number to identify cases of a specific disease. It is automatically generated, but it can be edited according to the regulations/nomenclature of the local health department.
+81.	Associated Case:
+The case to whom the sample belongs/taken from.
+82.	Associated Contact:
+A contact resulting from the case whose sample is  under consideration
+83.	Associated event:
+A participant of an event in relation to COVID-19
+84.	Associated event participant:
+A participant of an event in relation to COVID-19
+85.	Disease:
+A suspected disease for which a sample is taken for laboratory investigation.
+86.	District:
+A district within a region where a sample of a case or contact is taken (this might not be the district of residence of the person as documented/captured under "case person" or “contact person”).
+87.	Sent/Dispatched status:
+The state of whether or not a taken sample has left the site/place from which it was taken; enroute  to a relevant laboratory (usually assessed as 'yes' or 'no').
+88.	Date sent:
+The date on which a laboratory sample leaves the site/place from which was taken
+89.	Receive status:
+The state of whether or not a sent laboratory sample has been received by the responsible officer (usually assessed as 'yes' or 'no').
+90.	Receiving laboratory:
+The name of the laboratory that has received a given sample
+91.	Date received:
+The date on which a designated laboratory receives a given sample for laboratory investigation.
+92.	Type of sample:
+The specific body specimen of a case or contact that is taken (as a sample) for laboratory investigation. Eg. the types of samples for COVID-19 include: Nasal swap, throat swap, nasopharngeal swap, sputum, and blood.
+93.	Specimen condition:
+This is relates to quality and quantity (appropriateness) of the sample presented to  a laboratory. It is assessed as 'adequate' or 'inadequate' based on set criteria that are specific to a given  disease.
+94.	Purpose of sample:
+An indication/statement of whether or not a sample is intended for testing in a laboratory within a given jurisdiction (internal /in-house testing) or outside the said jurisdiction (external testings). This may be informed by the availabilty of laboratory service or the need for test validation.
+95.	Final Laboratory result:
+The outcome of testing of a laboratory sample. Possible outcomes include: positive, negative, pending.
+
 
 
