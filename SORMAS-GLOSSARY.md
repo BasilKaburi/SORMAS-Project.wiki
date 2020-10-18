@@ -1,84 +1,85 @@
-ENTITY: CASE
+**ENTITY: CASE**
 
-1.	Case ID:
+1.	**Case ID:**
 The case identification number is unique for each case. It is system generated and should not be used in any abbreviated form. This number cannot be edited by the user.
 
-2.	EPID Number:
+2.	**EPID Number:**
 A unique number to identify cases of a specific disease. It is automatically generated, but it can be edited according to the regulations/nomenclature of the local health department.
 
-3.	Date of report:
+3.	**Date of report:**
 The earliest date that the case was made known to a public health authority (e.g. hospital, local health department, clinician etc.)
 
-4.	Date of report:
+4.	**Date of report:**
 The earliest date that the case was made known to a public health authority (e.g. hospital, local health department, clinician etc.)
-5.	Reporting user:
+
+5.	**Reporting user:**
 User account that registered the case in SORMAS
 
-6.	Reporting user:
+6.	**Reporting user:**
 User account that registered the case in SORMAS
 
-7.	Classifying user:
+7.	**Classifying user:**
 User account that classified the case from “not yet classified” to any other classification
 
-8.	Case classification:
+8.	**Case classification:**
 Classification assigned to a case
 
-9.	Date of classification:
+9.	**Date of classification:**
 Date a case was classified to any other category apart from the default “Not yet classified”
 
-10.	Investigation status:
+10.	**Investigation status:**
 Information on the investigation status (the activity of the public health officer): pending/done/discarded investigation
 
-11.	Investigation date:
+11.	**Investigation date:**
 Start date of an investigation
 
-12.	Disease:
+12.	**Disease:**
 Type of disease (working diagnosis) of a case
 
-13.	Outcome of case:
+13.	**Outcome of case:**
 Status of the case at the end of the clinical course: recovered or deceased.
 
-14.	Case origin:
+14.	**Case origin:**
 Place where a case was identified. Either port of entry (ground crossing or air port or sea port) or in-country (e.g. hospital, home, school, care home)
 
-15.	Region:
+15.	**Region:**
 Region in the country where a case was identified (this might not be the region of residence of the person as documented/captured under “case person”).
 
-16.	District:
+16.	**District:**
 District within a region where a case was identified (this might not be the district of residence of the person as documented/captured under “case person”).
 
-17.	Community:
+17.	**Community:**
 Community within a region where the case was identified (this might not be the community of residence of the person as documented/captured under “case person”).
 
-18.	Health facility:
+18.	**Health facility:**
 Health facility within the community where a case was identified. Where available, select name of medical care facility from the drop-down menu
 
-19.	Report GPS latitude/longitude/accuracy in metres:
+19.	**Report GPS latitude/longitude/accuracy in metres:**
 Place where the case was reported. Using a mobile device, the fields are filled automatically or it can be entered manually with information from any GPS device
 
-20.	Quarantine (place of quarantine):
+20.	**Quarantine (place of quarantine):**
 A place (home, designated facility, etc.) where persons who were exposed to a contagious disease are kept separated from the general population under restricted movement to see if they become sick within the incubation period of the disease in question). 
 
-21.	Name of responsible surveillance officer:
+21.	**Name of responsible surveillance officer:**
 A public health officer at the district level who has been assigned the responsibility/task of following-up on a case.
 
-22.	Name of responsible clinician:
+22.	**Name of responsible clinician:**
 The name of a clinician in charge of a case
 
-23.	General comment:
+23.	**General comment:**
 Any additional information or remark related to the case.
 
-24.	Archive:
+24.	**Archive:**
 Refers to old cases that are not necessary for the daily work (e.g. recovered cases) that have been stored away from the user interface of the system. Thus, archived cases are not loaded by default to the user interface of the system, and this is important in order not to slow down system’s processing speed. Should the user wants to see archived cases in the case directory, a click on the case directory will open a pull-down menu next to “active cases”. The may now select “archived cases” or “all cases”.
 
-25.	Delete:
+25.	**Delete:**
 “Soft delete”. Cases are deleted from the statistics/export/view of the user but they are still maintained in the data base and tacked as “deleted”.  These cases can technically be removed. Only cases created by error should be deleted. Otherwise never delete a case!!
 
-26.	Discard:
+26.	**Discard:**
 If you made a change and you decide not to save the changes, click discard.
 
-27.	Save:
+27.	**Save:**
 Clicking on this change will save any changes made
 
 
-**ENTITY: CASE**
+****ENTITY: CASE****
