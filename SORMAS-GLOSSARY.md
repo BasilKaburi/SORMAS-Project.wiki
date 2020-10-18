@@ -1,20 +1,20 @@
 ENTITY: CASE
 
-1.	Case ID
+1.	Case ID:
 The case identification number is unique for each case. It is system generated and should not be used in any abbreviated form. This number cannot be edited by the user.
 
-2.	EPID Number
+2.	EPID Number:
 A unique number to identify cases of a specific disease. It is automatically generated, but it can be edited according to the regulations/nomenclature of the local health department.
 
-3.	Date of report
+3.	Date of report:
 The earliest date that the case was made known to a public health authority (e.g. hospital, local health department, clinician etc.)
 
-4.	Date of report
+4.	Date of report:
 The earliest date that the case was made known to a public health authority (e.g. hospital, local health department, clinician etc.)
-5.	Reporting user
+5.	Reporting user:
 User account that registered the case in SORMAS
 
-6.	Reporting user
+6.	Reporting user:
 User account that registered the case in SORMAS
 
 7.	Classifying user
