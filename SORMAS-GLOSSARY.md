@@ -223,29 +223,34 @@ Signal/event/cluster has no relation to COVID-19  (Signal/Ereignis/Cluster nicht
 •	Participants can be converted to cases
 •	Contacts can be converted to cases
 
-71.	Specific Attributes of an event:
+71.	**Specific Attributes of an event:**
 •	Can have one case
 •	Has the description of the event/incident
 •	Has a location
 •	Han be converted to cluster
-72.	Special case “Household quarantine”:
+
+72.	**Special case “Household quarantine”:**
 Management of  the quarantine in a household with more than one member
-73.	Place:
+
+73.	**Place:**
 If type of place is “home/household”, then all event participants are defined as contacts to the first case in the event if the case is in household quarantine.
-74.	Follow-up period:
+74.	**Follow-up period:**
 the follow-up time needs to be extended based on onset of the symptoms of the most recent case in the household. This should happen when an event participant is converted to a case (the second, third,  … case if event, but no the first).
-75.	Speciifiic attributes of "Screening":
+
+75.	**Specific attributes of "Screening":**
 •	Screening has participants
 •	List of participants can be imported and exported
 •	Participants have samples and laboratory results
 •	There is  a location where the screening takes place
-76.	Specific attributes of a "signal":
+
+76.	**Specific attributes of a "signal":**
 •	More than one signal from different sources is possible from the public/police, by phone/E-mail or individual persons, social media, newsb, twitter analysis, algorithms (web crawler, mathematical models etc.)
 •	A signal can have a reporting person
 •	A signal has the description of the incident/notes/rumour/analysis results etc.
 •	Signal can be related to a group of cases,  to a  single case, to a reported situation
 •	A signal can be converted to event, or dropped if not found relevant
-77.	Specific Attributes of a "Cluster":
+
+77.	**Specific Attributes of a "Cluster":**
 •	A cluster can have cases, contacts and participants
 •	A cluster has at least two cases
 •	Can be a nosocomial (health facility-acquired) cluster
@@ -256,6 +261,9 @@ the follow-up time needs to be extended based on onset of the symptoms of the mo
 •	A group of cases/contacts/participants with individual information
 •	Metadata on the cluster: disease, time, place, setting (Infektionsumfeld), description of situation, measures taken
 •	Clusters can be combined to a “regional” outbreak at state/national level.
-78.	Specific Attribute of "Dropped":
+
+78.	**Specific Attribute of "Dropped":**
 The signal/event/cluster is not COVID-19 related, therefore the file is closed.
+
+
 
