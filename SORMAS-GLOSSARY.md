@@ -82,4 +82,34 @@ If you made a change and you decide not to save the changes, click discard.
 Clicking on this change will save any changes made
 
 
-****ENTITY: CASE****
+**ENTITY: CASE**
+
+28.	Present condition
+The  condition of a person at the time she/he becomes a case: There are 3 possibilities viz. alive, dead, and buried.
+
+29.	Alive
+Case is alive irrespective of clinical condition
+
+30.	Date of Death
+Case has been certified clinically dead
+
+31.	Buried
+Status and type of burial
+
+32.	Responsible disease
+Specify the epidemic disease that caused the death
+
+33.	National health number
+Social security number of case-person. For countries that use social security number, the number uniquely identifies the person. Duplicate detection in SORMAS uses this number in addition to the date of birth and the name of the case-person.
+
+34.	National health number
+Social security number of case-person. For countries that use social security number, the number uniquely identifies the person. Duplicate detection in SORMAS uses this number in addition to the date of birth and the name of the case-person.
+
+35.	Hospitalisation
+The current and the previous hospitalizations
+
+36.	Hospital name
+The name of the hospital where the case is currently located. This information is entered when creating or editing the case data.
+
+37.	Symptoms
+Collection of all the symptoms presented by the case
