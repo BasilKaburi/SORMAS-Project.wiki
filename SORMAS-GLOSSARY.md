@@ -197,19 +197,24 @@ The user account reporting on a contact.
 64.	**Source case:**
 A case by which a contact got exposed. A contact is linked to the case ID of its source case.
 
-ENTITY: EVENT
+**ENTITY: EVENT**
 
-65.	Signal:
+65.	**Signal:**
 Information/notes on COVID -19 (Informationen/Hinweise zu COVID-19)
-66.	Event:
+
+66.	**Event:**
 Event in relation to COVID-19 (Ereignis in Zusammenhang mit COVID-19)
-67.	Screening:
+
+67.	**Screening:**
 Laboratory investigation for SARS-CoV-2 in a defined group of individuals (Probennahme und Untersuchung auf SARS-CoV-2  bei einer definierten Personengruppe)
-68.	Cluster:
+
+68.	**Cluster:**
 Joint occurrence of more than one case or of more cases than expected (Gemeinsames Auftreten von mehr als einem Fall bzw. Von mehr Fällen als erwartet)
-69.	Dropped:
+
+69.	**Dropped:**
 Signal/event/cluster has no relation to COVID-19  (Signal/Ereignis/Cluster nicht in Zusammenhang mit COVID-19)
-70.	General Attributes of an "event":
+
+70.	**General Attributes of an "event":**
 •	Date on which an event is starts
 •	Date on which an event ends
 •	Can have participants
