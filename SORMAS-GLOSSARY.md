@@ -82,7 +82,7 @@ If you made a change and you decide not to save the changes, click discard.
 Clicking on this change will save any changes made
 
 
-**ENTITY: CASE**
+**CASE PERSON**
 
 28.	**Present condition:**
 The  condition of a person at the time she/he becomes a case: There are 3 possibilities viz. alive, dead, and buried.
